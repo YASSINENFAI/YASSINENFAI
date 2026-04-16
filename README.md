@@ -12,7 +12,7 @@
 ```python
 yassine = {
     "name": "Yassine Nfouh",
-    "location": "Tangier, Morocco 🇲🇦",
+    "location": "Morocco 🇲🇦",
     "since": 2024,
     "motto": "Build AI tools that solve real problems",
     "focus": "AI Agents, Automation, Full-Stack Development",
